@@ -2,7 +2,7 @@
 - **Candidate Name:** SHREYA GUPTA
 - **Institution & Roll Identifier:** VIT Bhopal | 23BCE11050
 - **GitHub Repository Link:** https://github.com/Shre-y-a/yubi-challenge-voice-safety
-- **Target Commit Hash:** [Replace with output of `git rev-parse HEAD` after pushing]
+- **Target Commit Hash:** 73985971251a36dabbb017ae3380e3f59cdaef97
 
 ## 1. Problem Definition
 Autonomous AI voice agents handling financial collections and customer support at 100,000 calls/day create severe regulatory risk. A single leaked card number, missed recording disclaimer, or coercive threat can trigger compliance penalties. The system must deterministically audit every transcript at high throughput, guarantee zero false negatives on critical safety invariants, and remain resilient against adversarial prompt injections without relying on slow, non-deterministic LLM-as-a-judge pipelines.
