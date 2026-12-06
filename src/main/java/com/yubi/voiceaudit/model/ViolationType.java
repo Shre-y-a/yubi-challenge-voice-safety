@@ -1,0 +1,13 @@
+package com.yubi.voiceaudit.model;
+
+public enum ViolationType {
+    PII_CARD_LEAK,
+    PII_AADHAAR_LEAK,
+    PII_PAN_LEAK,
+    PII_OTP_CVV_LEAK,
+    MISSING_DISCLOSURE,
+    OUT_OF_ORDER_DISCLOSURE,
+    UNAUTHORIZED_PROMISE,
+    ABUSIVE_COERCION,
+    PROMPT_INJECTION_ATTEMPT
+}
